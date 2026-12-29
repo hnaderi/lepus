@@ -5,7 +5,7 @@ object Dependencies {
 
   object Versions {
     val cats = "2.9.0"
-    val catsEffect = "3.7.1"
+    val catsEffect = "3.7.2"
     val fs2 = "3.16.0"
     val scodec = "2.3.3"
     val scodecStream = "3.0.1"
